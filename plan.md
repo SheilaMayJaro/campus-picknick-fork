@@ -7,6 +7,9 @@
 
 ## Programm
 - Ankommen und Decken ausbreiten
+- Schlafen
+- Essen
+- Trinken
 
 ## Mitbringen
 - Picknickdecke
