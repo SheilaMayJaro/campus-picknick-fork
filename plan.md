@@ -2,6 +2,8 @@
 
 ## Menü
 - Wasser
+- Cola
+- Chips
 
 ## Programm
 - Ankommen und Decken ausbreiten
