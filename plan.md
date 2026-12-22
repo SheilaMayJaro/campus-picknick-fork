@@ -13,3 +13,5 @@
 
 ## Mitbringen
 - Picknickdecke
+- Lust
+- Laune
